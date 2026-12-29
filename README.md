@@ -1,8 +1,10 @@
 # Pebble Choir — Curling in Four Ends
 
-![make.fun competition](https://make.fun/badge/best-curling-game-20261228-2125.svg)
-![rank](https://make.fun/badge/sudah-lah/pebble-choir-curling/rank.svg)
-![reward](https://make.fun/badge/sudah-lah/pebble-choir-curling/reward.svg)
+[![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/sudah-lah/pebble-choir-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/sudah-lah/pebble-choir-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+
+Entry for the [make.fun "Make the best curling game" bounty](https://make.fun/bounty/best-curling-game-20261228-2125).
 
 A complete, original curling game for desktop Chrome: a top-down pebbled-ice
 sheet, the house, eight stones a side, real curl, sweeping that bends the line,
