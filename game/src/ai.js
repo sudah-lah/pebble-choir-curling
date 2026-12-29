@@ -90,6 +90,10 @@ export function planShot(stones, team, stonesLeft = 4) {
       if (shot.kind === "draw" || shot.kind === "guard" || shot.kind === "freeze") {
         value -= Math.min(24, landed / 9);
       }
+      // Playtest tuning: the skip reached for the take-out on almost every
+      // stone. A small early-end tax keeps guards and draws in the plan
+      // unless the hit is clearly worth more than the position it gives up.
+      if ((shot.kind === "takeout" || shot.kind === "peel") && stonesLeft > 2) value -= 5;
       if (!best || value > best.value) {
         best = { ...shot, angle, speed, spin, value };
       }

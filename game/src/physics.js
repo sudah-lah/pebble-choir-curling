@@ -9,7 +9,7 @@ export const ICE = {
   friction: 58, // px/s^2 of deceleration on unswept ice
   sweptFriction: 0.78, // sweeping multiplies friction by this
   curl: 10.5, // peak lateral acceleration from rotation, px/s^2
-  sweptCurl: 0.55, // sweeping multiplies curl by this
+  sweptCurl: 0.38, // sweeping multiplies curl by this: brooms visibly straighten the line
   restitution: 0.94, // stone-on-stone bounce
   stopSpeed: 4,
 };
